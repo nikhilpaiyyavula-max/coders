@@ -1,0 +1,6 @@
+{
+  "name": "StudyAI",
+  "description": "AI-powered personalized learning, RAG knowledge base, intelligent study planning, and adaptive assessment platform for college students.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
