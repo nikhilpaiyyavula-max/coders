@@ -35,6 +35,8 @@ jobs:
           fi
 
       - name: Build production bundle
+        env:
+          VITE_API_BASE_URL: ${{ vars.VITE_API_BASE_URL || '' }}
         run: npx vite build
 
       - name: Upload Pages artifact

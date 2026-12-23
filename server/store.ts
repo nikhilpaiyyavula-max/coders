@@ -34,7 +34,9 @@ interface DatabaseState {
   documentChunks: DocumentChunk[];
 }
 
-const DATA_DIR = path.resolve(process.cwd(), 'data');
+const DATA_DIR = process.env.VERCEL
+  ? path.join('/tmp', 'studyai-data')
+  : path.resolve(process.cwd(), 'data');
 const DB_PATH = path.join(DATA_DIR, 'studyai-store.json');
 
 const SESSION_SECRET =
