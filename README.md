@@ -1,5 +1,14 @@
-# StudyAI — AI-Powered Personalized Learning & Intelligent Assessment Platform
-
+PROJECT TITLE :
+  # StudyAI — AI-Powered Personalized Learning & Intelligent Assessment Platform
+Team Name : Study Minds
+Team Lead : P Nikhil
+Team Members :
+  1.T.saikumar
+  2.N.Nivas
+  3.G.Praveen
+  4.Rahil sheikh
+  5.Pavan Sai
+  
 StudyAI is a full-stack B.Tech academic learning platform built with React, TypeScript, Tailwind CSS, Express, Recharts, and server-side Google Gemini integration (`@google/genai`).
 
 ## Features
